@@ -57,6 +57,7 @@ body {
   font-size: 1rem;
   line-height: 1.85;
   overflow-wrap: anywhere;
+  text-autospace: normal;
   -webkit-text-size-adjust: 100%;
   -webkit-font-smoothing: antialiased;
 }
@@ -764,6 +765,7 @@ pre {
   font-size: 0.8125rem;
   line-height: 1.7;
   background: var(--surface) !important;
+  text-autospace: no-autospace;
 }
 pre code {
   counter-reset: line;
