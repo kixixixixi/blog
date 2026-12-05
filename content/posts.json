@@ -76,5 +76,14 @@
     "tags": ["thinking"],
     "path": "posts/what-is-culture.mdx",
     "published": true
+  },
+  {
+    "id": 9,
+    "slug": "electric-circuit-4",
+    "title": "例題と演習で学ぶ電気回路 #4",
+    "date": "2026-12-05",
+    "tags": [],
+    "path": "posts/electric-circuit-4.mdx",
+    "published": true
   }
 ]
